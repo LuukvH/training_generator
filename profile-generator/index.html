@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training Profile Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Training Profile Generator</h1>
+        <p class="subtitle">Kies waar jij deze training extra op wilt focussen</p>
+
+        <div class="categories">
+            <div class="category">
+                <label for="mobiliteit">Mobiliteit</label>
+                <div class="category-desc">Wil je deze training extra aandacht geven aan mobiliteit en soepel bewegen?
+                </div>
+                <div class="focus-buttons">
+                    <button class="focus-btn" data-category="mobiliteit" data-value="1">Laag</button>
+                    <button class="focus-btn" data-category="mobiliteit" data-value="2">Gemiddeld</button>
+                    <button class="focus-btn" data-category="mobiliteit" data-value="3">Hoog</button>
+                </div>
+            </div>
+
+            <div class="category">
+                <label for="loop">Loop</label>
+                <div class="category-desc">Wil je deze training extra aandacht geven aan hardlopen en conditie?</div>
+                <div class="focus-buttons">
+                    <button class="focus-btn" data-category="loop" data-value="1">Laag</button>
+                    <button class="focus-btn" data-category="loop" data-value="2">Gemiddeld</button>
+                    <button class="focus-btn" data-category="loop" data-value="3">Hoog</button>
+                </div>
+            </div>
+
+            <div class="category">
+                <label for="core">Core</label>
+                <div class="category-desc">Wil je deze training extra aandacht geven aan core en rompstabiliteit?</div>
+                <div class="focus-buttons">
+                    <button class="focus-btn" data-category="core" data-value="1">Laag</button>
+                    <button class="focus-btn" data-category="core" data-value="2">Gemiddeld</button>
+                    <button class="focus-btn" data-category="core" data-value="3">Hoog</button>
+                </div>
+            </div>
+
+            <div class="category">
+                <label for="kracht">Kracht</label>
+                <div class="category-desc">Wil je deze training extra aandacht geven aan kracht en spieropbouw?</div>
+                <div class="focus-buttons">
+                    <button class="focus-btn" data-category="kracht" data-value="1">Laag</button>
+                    <button class="focus-btn" data-category="kracht" data-value="2">Gemiddeld</button>
+                    <button class="focus-btn" data-category="kracht" data-value="3">Hoog</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="result-section" id="resultSection" style="display: none;">
+            <h2>Jouw Training Profiel</h2>
+            <div class="profile-header">
+                <div class="profile-name" id="profileName">-</div>
+                <div class="profile-description" id="profileDescription">-</div>
+            </div>
+            <button class="reset-btn" id="resetBtn">Reset Keuzes</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

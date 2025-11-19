@@ -1,0 +1,139 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f7f7f7;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 900px;
+    margin: 40px auto;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+}
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+.exercise-page {
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e0e0e0;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 40px;
+}
+.exercise-img {
+    max-width: 350px;
+    max-height: 350px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 16px rgba(102,126,234,0.15);
+}
+.exercise-info {
+    flex: 1;
+}
+.exercise-title {
+    font-size: 2em;
+    font-weight: bold;
+    color: #667eea;
+    margin-bottom: 10px;
+}
+.exercise-category {
+    font-size: 1.1em;
+    color: #888;
+    margin-bottom: 20px;
+}
+.variant-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    font-size: 0.9em;
+}
+.variant-table th, .variant-table td {
+    border: 1px solid #e0e0e0;
+    padding: 4px;
+    text-align: left;
+}
+.variant-table th {
+    background: #f0f0f0;
+    color: #333;
+}
+.profile-table {
+    font-size: 0.65em;
+    width: 320px;
+    float: right;
+    margin-left: 30px;
+    margin-bottom: 0;
+    border-collapse: collapse;
+    columns: 2;
+    -webkit-columns: 2;
+    column-gap: 10px;
+}
+.profile-table th, .profile-table td {
+    border: 1px solid #e0e0e0;
+    padding: 2px 4px;
+    text-align: left;
+    word-break: break-word;
+}
+.profile-table th {
+    background: #e8e8ff;
+    color: #333;
+}
+@media print {
+    body {
+        background: white;
+    }
+    .container {
+        box-shadow: none;
+        margin: 0;
+        padding: 0;
+        max-width: 100%;
+    }
+    #printBtn {
+        display: none !important;
+    }
+    .exercise-page {
+        page-break-after: always;
+        border-bottom: none;
+        margin-bottom: 0;
+        padding-bottom: 0;
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 40px;
+    }
+    .exercise-img {
+        max-width: 350px;
+        max-height: 350px;
+    }
+    .exercise-title {
+        font-size: 2em;
+    }
+    .variant-table {
+        font-size: 0.85em;
+    }
+    .variant-table th, .variant-table td {
+        padding: 2px;
+    }
+    .profile-table {
+        font-size: 0.6em;
+        width: 320px;
+        float: right;
+        margin-left: 30px;
+        columns: 2;
+        -webkit-columns: 2;
+        column-gap: 10px;
+    }
+    .profile-table th, .profile-table td {
+        padding: 1px 2px;
+    }
+}

@@ -1,0 +1,99 @@
+{
+  "baantraining": {
+    "stations": [
+      {
+        "categorie": "kracht",
+        "oefeningen": [
+          {
+            "naam": "squats",
+            "afbeelding": "images/squats.jpg",
+            "variaties": [
+              {"niveau": "licht", "sets": 3, "herhalingen": 12, "duur": null, "beschrijving": "squats zonder zandzak"},
+              {"niveau": "middel", "sets": 3, "herhalingen": 15, "duur": null, "beschrijving": "squats met lichte zandzak"},
+              {"niveau": "zwaar", "sets": 4, "herhalingen": 20, "duur": null, "beschrijving": "squats met zware zandzak"}
+            ]
+          },
+          {
+            "naam": "medicine ball slam",
+            "afbeelding": "images/medicine-ball-slam.png",
+            "variaties": [
+              {"niveau": "licht", "sets": 2, "herhalingen": 10, "duur": null, "beschrijving": "lichte slam met medicine ball"},
+              {"niveau": "middel", "sets": 3, "herhalingen": 15, "duur": null, "beschrijving": "slam met middelzware medicine ball"},
+              {"niveau": "zwaar", "sets": 4, "herhalingen": 20, "duur": null, "beschrijving": "slam met middelzware medicine ball"}
+            ]
+          }
+        ]
+      },
+      {
+        "categorie": "core",
+        "oefeningen": [
+          {
+            "naam": "plank",
+            "afbeelding": "images/plank.png",
+            "variaties": [
+              {"niveau": "licht", "sets": 2, "herhalingen": null, "duur": "20s", "beschrijving": "plank op knieën"},
+              {"niveau": "middel", "sets": 3, "herhalingen": null, "duur": "40s", "beschrijving": "plank op tenen"},
+              {"niveau": "zwaar", "sets": 4, "herhalingen": null, "duur": "60s", "beschrijving": "plank met arm- of beenheffen"}
+            ]
+          },
+          {
+            "naam": "russian twists",
+            "afbeelding": "images/medicine-ball-twist.png",
+            "variaties": [
+              {"niveau": "licht", "sets": 2, "herhalingen": 15, "duur": null, "beschrijving": "twists zonder gewicht"},
+              {"niveau": "middel", "sets": 3, "herhalingen": 20, "duur": null, "beschrijving": "twists met lichte medicine ball"},
+              {"niveau": "zwaar", "sets": 4, "herhalingen": 25, "duur": null, "beschrijving": "twists met zware medicine ball"}
+            ]
+          }
+        ]
+      },
+      {
+        "categorie": "loop",
+        "oefeningen": [
+          {
+            "naam": "sprints",
+            "afbeelding": "images/sprints.png",
+            "variaties": [
+              {"niveau": "licht", "sets": 3, "herhalingen": null, "duur": "50m", "beschrijving": "50 meter sprint"},
+              {"niveau": "middel", "sets": 4, "herhalingen": null, "duur": "70m", "beschrijving": "70 meter sprint"},
+              {"niveau": "zwaar", "sets": 5, "herhalingen": null, "duur": "100m", "beschrijving": "100 meter sprint"}
+            ]
+          },
+          {
+            "naam": "shuttle runs",
+            "afbeelding": "images/shuttle-runs.png",
+            "variaties": [
+              {"niveau": "licht", "sets": 2, "herhalingen": 2, "duur": null, "beschrijving": "2x10 meter"},
+              {"niveau": "middel", "sets": 3, "herhalingen": 4, "duur": null, "beschrijving": "4x10 meter"},
+              {"niveau": "zwaar", "sets": 4, "herhalingen": 6, "duur": null, "beschrijving": "6x10 meter met kort herstel"}
+            ]
+          }
+        ]
+      },
+      {
+        "categorie": "mobiliteit",
+        "oefeningen": [
+          {
+            "naam": "lunges",
+            "afbeelding": "images/lunges.png",
+            "variaties": [
+              {"niveau": "licht", "sets": 2, "herhalingen": 10, "duur": null, "beschrijving": "lunges zonder gewicht"},
+              {"niveau": "middel", "sets": 3, "herhalingen": 12, "duur": null, "beschrijving": "lunges met dumbbells"},
+              {"niveau": "zwaar", "sets": 4, "herhalingen": 15, "duur": null, "beschrijving": "jump lunges"}
+            ]
+          },
+          {
+            "naam": "bear hug carry",
+            "afbeelding": "images/bear-hug.png",
+            "variaties": [
+              {"niveau": "licht", "sets": 2, "herhalingen": null, "duur": "15m", "beschrijving": "draag een lichte zandzak dicht tegen je aan"},
+              {"niveau": "middel", "sets": 3, "herhalingen": null, "duur": "30m", "beschrijving": "draag een middelzware zandzak"},
+              {"niveau": "zwaar", "sets": 4, "herhalingen": null, "duur": "50m", "beschrijving": "draag een zware zandzak"}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
+  

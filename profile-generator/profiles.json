@@ -1,0 +1,814 @@
+{
+  "profiles": {
+    "1": {
+      "name": "De Slome Slak",
+      "description": "Rustig aan, dat is het motto!",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 1,
+        "core": 1,
+        "kracht": 1
+      }
+    },
+    "2": {
+      "name": "De Trage Schildpad",
+      "description": "Langzaam maar zeker wins the race",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 1,
+        "core": 1,
+        "kracht": 2
+      }
+    },
+    "3": {
+      "name": "De Loopzwerver",
+      "description": "Beetje hardlopen, verder chillen",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 1,
+        "core": 1,
+        "kracht": 3
+      }
+    },
+    "4": {
+      "name": "De Core Vermijder",
+      "description": "Planken? Nee bedankt!",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 1,
+        "core": 2,
+        "kracht": 1
+      }
+    },
+    "5": {
+      "name": "De Yogapanda",
+      "description": "Flexibel maar niet fanatiek",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 1,
+        "core": 2,
+        "kracht": 2
+      }
+    },
+    "6": {
+      "name": "De Sprintluiaard",
+      "description": "Af en toe een sprintje, dan weer chillen",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 1,
+        "core": 2,
+        "kracht": 3
+      }
+    },
+    "7": {
+      "name": "De Weekendatleet",
+      "description": "Zondag ochtend hardlopen, verder Netflix",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 1,
+        "core": 3,
+        "kracht": 1
+      }
+    },
+    "8": {
+      "name": "De Balanszoeker",
+      "description": "Van alles een beetje, meester in niks",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 1,
+        "core": 3,
+        "kracht": 2
+      }
+    },
+    "9": {
+      "name": "De Cardio Koning",
+      "description": "Lopen is leven!",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 1,
+        "core": 3,
+        "kracht": 3
+      }
+    },
+    "10": {
+      "name": "De Krachtmijder",
+      "description": "Gewichten? Die zijn voor anderen",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 2,
+        "core": 1,
+        "kracht": 1
+      }
+    },
+    "11": {
+      "name": "De Buikspier Beginbagger",
+      "description": "Core training? Misschien volgende week",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 2,
+        "core": 1,
+        "kracht": 2
+      }
+    },
+    "12": {
+      "name": "De Lounge Lizard",
+      "description": "Fitness op z'n gemakst",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 2,
+        "core": 1,
+        "kracht": 3
+      }
+    },
+    "13": {
+      "name": "De Hardloop Hobbyist",
+      "description": "Als ik loop, loop ik hard!",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 2,
+        "core": 2,
+        "kracht": 1
+      }
+    },
+    "14": {
+      "name": "De Conditie Cowboy",
+      "description": "Cardio first, rest later",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 2,
+        "core": 2,
+        "kracht": 2
+      }
+    },
+    "15": {
+      "name": "De Marathon Minnaar",
+      "description": "Kilometers vreten is mijn passie",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 2,
+        "core": 2,
+        "kracht": 3
+      }
+    },
+    "16": {
+      "name": "De Plank Procrastinator",
+      "description": "Core oefeningen uitstellen is ook een kunst",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 2,
+        "core": 3,
+        "kracht": 1
+      }
+    },
+    "17": {
+      "name": "De Buik Bouwer",
+      "description": "Sixpack in aanbouw... al 3 jaar",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 2,
+        "core": 3,
+        "kracht": 2
+      }
+    },
+    "18": {
+      "name": "De Rennende Romp",
+      "description": "Snelle benen, sterke core",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 2,
+        "core": 3,
+        "kracht": 3
+      }
+    },
+    "19": {
+      "name": "De Kracht Weglater",
+      "description": "Cardio en core, dat is genoeg",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 3,
+        "core": 1,
+        "kracht": 1
+      }
+    },
+    "20": {
+      "name": "De Duracell Konijn",
+      "description": "Blijft maar doorgaan!",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 3,
+        "core": 1,
+        "kracht": 2
+      }
+    },
+    "21": {
+      "name": "De Ultra Runner",
+      "description": "Marathon? Dat is warming-up!",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 3,
+        "core": 1,
+        "kracht": 3
+      }
+    },
+    "22": {
+      "name": "De Krachteloze",
+      "description": "Alles behalve gewichten tillen",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 3,
+        "core": 2,
+        "kracht": 1
+      }
+    },
+    "23": {
+      "name": "De Stretchy McStretch",
+      "description": "Rekken en bewegen zonder problemen",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 3,
+        "core": 2,
+        "kracht": 2
+      }
+    },
+    "24": {
+      "name": "De Flexibele Flamingo",
+      "description": "Lenig als een kat, maar geen powerhouse",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 3,
+        "core": 2,
+        "kracht": 3
+      }
+    },
+    "25": {
+      "name": "De Mobiele Mamba",
+      "description": "Beweging is mijn tweede natuur",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 3,
+        "core": 3,
+        "kracht": 1
+      }
+    },
+    "26": {
+      "name": "De Beweeglijke Bok",
+      "description": "Springen, bukken, bewegen!",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 3,
+        "core": 3,
+        "kracht": 2
+      }
+    },
+    "27": {
+      "name": "De Elastische Eenhoorn",
+      "description": "Magisch flexibel",
+      "breakdown": {
+        "mobiliteit": 1,
+        "loop": 3,
+        "core": 3,
+        "kracht": 3
+      }
+    },
+    "28": {
+      "name": "De Allrounder Amateur",
+      "description": "Van alles wat, nergens goed in",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 1,
+        "core": 1,
+        "kracht": 1
+      }
+    },
+    "29": {
+      "name": "De Evenwichtige Edgar",
+      "description": "Perfecte balans? Bijna!",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 1,
+        "core": 1,
+        "kracht": 2
+      }
+    },
+    "30": {
+      "name": "De Mobiele Marathonner",
+      "description": "Lang lopen EN flexibel blijven",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 1,
+        "core": 1,
+        "kracht": 3
+      }
+    },
+    "31": {
+      "name": "De Core Negeerder",
+      "description": "Buikspieren zijn overrated",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 1,
+        "core": 2,
+        "kracht": 1
+      }
+    },
+    "32": {
+      "name": "De Stabiele Starter",
+      "description": "Core training op basis niveau",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 1,
+        "core": 2,
+        "kracht": 2
+      }
+    },
+    "33": {
+      "name": "De Romp Rotator",
+      "description": "Bewegelijk en stabiel in de core",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 1,
+        "core": 2,
+        "kracht": 3
+      }
+    },
+    "34": {
+      "name": "De Spier Skipper",
+      "description": "Alles doen, behalve krachttraining",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 1,
+        "core": 3,
+        "kracht": 1
+      }
+    },
+    "35": {
+      "name": "De Bewegende Berg",
+      "description": "Veel bewegen, weinig gewicht",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 1,
+        "core": 3,
+        "kracht": 2
+      }
+    },
+    "36": {
+      "name": "De Dynamische Danser",
+      "description": "Beweging en core in harmonie",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 1,
+        "core": 3,
+        "kracht": 3
+      }
+    },
+    "37": {
+      "name": "De Cardio Core Combo",
+      "description": "Lopen en planken, dat is alles",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 2,
+        "core": 1,
+        "kracht": 1
+      }
+    },
+    "38": {
+      "name": "De Rennende Rotsblok",
+      "description": "Snelle benen, sterke core, geen spieren",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 2,
+        "core": 1,
+        "kracht": 2
+      }
+    },
+    "39": {
+      "name": "De Aerobe Atleet",
+      "description": "Cardio en core op maximaal niveau",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 2,
+        "core": 1,
+        "kracht": 3
+      }
+    },
+    "40": {
+      "name": "De Gewicht Grijper",
+      "description": "Eindelijk wat kracht erbij!",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 2,
+        "core": 2,
+        "kracht": 1
+      }
+    },
+    "41": {
+      "name": "De Halve Hercules",
+      "description": "Beetje bewegen, beetje tillen",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 2,
+        "core": 2,
+        "kracht": 2
+      }
+    },
+    "42": {
+      "name": "De Mobiele Muskel",
+      "description": "Flexibel en sterk",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 2,
+        "core": 2,
+        "kracht": 3
+      }
+    },
+    "43": {
+      "name": "De Startende Sterke",
+      "description": "Beweging en kracht combineren",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 2,
+        "core": 3,
+        "kracht": 1
+      }
+    },
+    "44": {
+      "name": "De Spier Sproeier",
+      "description": "Overal een beetje spier",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 2,
+        "core": 3,
+        "kracht": 2
+      }
+    },
+    "45": {
+      "name": "De Power Panda",
+      "description": "Sterk maar ook flexibel",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 2,
+        "core": 3,
+        "kracht": 3
+      }
+    },
+    "46": {
+      "name": "De Kracht Kardio Combo",
+      "description": "Lopen én tillen, beide rustig",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 3,
+        "core": 1,
+        "kracht": 1
+      }
+    },
+    "47": {
+      "name": "De Gemengde Krijger",
+      "description": "Balance tussen cardio en kracht",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 3,
+        "core": 1,
+        "kracht": 2
+      }
+    },
+    "48": {
+      "name": "De Hardloop Hulk",
+      "description": "Snel EN sterk",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 3,
+        "core": 1,
+        "kracht": 3
+      }
+    },
+    "49": {
+      "name": "De Buik Bombardeer",
+      "description": "Core en kracht, lekker basic",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 3,
+        "core": 2,
+        "kracht": 1
+      }
+    },
+    "50": {
+      "name": "De Stabiele Sterkerd",
+      "description": "Core en kracht gaan hand in hand",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 3,
+        "core": 2,
+        "kracht": 2
+      }
+    },
+    "51": {
+      "name": "De Romp Reus",
+      "description": "Sterke core, sterke spieren",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 3,
+        "core": 2,
+        "kracht": 3
+      }
+    },
+    "52": {
+      "name": "De Functionele Fighter",
+      "description": "Beweging, stabiliteit en kracht",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 3,
+        "core": 3,
+        "kracht": 1
+      }
+    },
+    "53": {
+      "name": "De Complete Charlie",
+      "description": "Alles op gemiddeld niveau",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 3,
+        "core": 3,
+        "kracht": 2
+      }
+    },
+    "54": {
+      "name": "De Allround Atleet",
+      "description": "Cardio, core en kracht in balans",
+      "breakdown": {
+        "mobiliteit": 2,
+        "loop": 3,
+        "core": 3,
+        "kracht": 3
+      }
+    },
+    "55": {
+      "name": "De Bodybuilder Light",
+      "description": "Meer gewichten, minder cardio",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 1,
+        "core": 1,
+        "kracht": 1
+      }
+    },
+    "56": {
+      "name": "De Spier Stapelaar",
+      "description": "Focus op kracht, rest is bonus",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 1,
+        "core": 1,
+        "kracht": 2
+      }
+    },
+    "57": {
+      "name": "De Krachtpatser",
+      "description": "Gewichten zijn mijn beste vrienden",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 1,
+        "core": 1,
+        "kracht": 3
+      }
+    },
+    "58": {
+      "name": "De Bewegende Bodybuilder",
+      "description": "Flexibel en gespierd",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 1,
+        "core": 2,
+        "kracht": 1
+      }
+    },
+    "59": {
+      "name": "De Sterke Springer",
+      "description": "Kracht met mobiliteit",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 1,
+        "core": 2,
+        "kracht": 2
+      }
+    },
+    "60": {
+      "name": "De Flexibele Fitness Fanaat",
+      "description": "Beweeglijk en krachtig",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 1,
+        "core": 2,
+        "kracht": 3
+      }
+    },
+    "61": {
+      "name": "De Powerlifter Pupil",
+      "description": "Focus op die gains!",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 1,
+        "core": 3,
+        "kracht": 1
+      }
+    },
+    "62": {
+      "name": "De Lift-a-Lot",
+      "description": "Gewichten tillen is mijn cardio",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 1,
+        "core": 3,
+        "kracht": 2
+      }
+    },
+    "63": {
+      "name": "De Mobiele Machoman",
+      "description": "Sterk, flexibel en snel",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 1,
+        "core": 3,
+        "kracht": 3
+      }
+    },
+    "64": {
+      "name": "De CrossFit Curious",
+      "description": "Van alles wat, maar vooral kracht",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 2,
+        "core": 1,
+        "kracht": 1
+      }
+    },
+    "65": {
+      "name": "De Balanced Beast",
+      "description": "Goed in alles, meester in weinig",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 2,
+        "core": 1,
+        "kracht": 2
+      }
+    },
+    "66": {
+      "name": "De Workout Warrior",
+      "description": "Cardio, core, kracht - bring it on!",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 2,
+        "core": 1,
+        "kracht": 3
+      }
+    },
+    "67": {
+      "name": "De Spier Sprint Specialist",
+      "description": "Snel en sterk, dat is de deal",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 2,
+        "core": 2,
+        "kracht": 1
+      }
+    },
+    "68": {
+      "name": "De Explosive Expert",
+      "description": "Snelheid en kracht gecombineerd",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 2,
+        "core": 2,
+        "kracht": 2
+      }
+    },
+    "69": {
+      "name": "De Nice Athlete",
+      "description": "Lekker gebalanceerd in alles",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 2,
+        "core": 2,
+        "kracht": 3
+      }
+    },
+    "70": {
+      "name": "De Plank Powerhouse",
+      "description": "Core en kracht op hoog niveau",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 2,
+        "core": 3,
+        "kracht": 1
+      }
+    },
+    "71": {
+      "name": "De Sixpack Stacker",
+      "description": "Abs en weights, baby!",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 2,
+        "core": 3,
+        "kracht": 2
+      }
+    },
+    "72": {
+      "name": "De Romp Rambo",
+      "description": "Sterke core, sterke body",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 2,
+        "core": 3,
+        "kracht": 3
+      }
+    },
+    "73": {
+      "name": "De Complete Krachtpatser",
+      "description": "Alles op orde, focus op kracht",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 3,
+        "core": 1,
+        "kracht": 1
+      }
+    },
+    "74": {
+      "name": "De Hybrid Hero",
+      "description": "Perfect gebalanceerd",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 3,
+        "core": 1,
+        "kracht": 2
+      }
+    },
+    "75": {
+      "name": "De Ultimate Fighter",
+      "description": "Cardio, core en kracht op top niveau",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 3,
+        "core": 1,
+        "kracht": 3
+      }
+    },
+    "76": {
+      "name": "De Mega Machien",
+      "description": "Maximale kracht in alles",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 3,
+        "core": 2,
+        "kracht": 1
+      }
+    },
+    "77": {
+      "name": "De Beast Mode",
+      "description": "Alles op maximaal, behalve lopen",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 3,
+        "core": 2,
+        "kracht": 2
+      }
+    },
+    "78": {
+      "name": "De Onvermoeibare",
+      "description": "Alles maximaal, geen grenzen",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 3,
+        "core": 2,
+        "kracht": 3
+      }
+    },
+    "79": {
+      "name": "De Super Soldaat",
+      "description": "Elite niveau in alles",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 3,
+        "core": 3,
+        "kracht": 1
+      }
+    },
+    "80": {
+      "name": "De Gym Gladiator",
+      "description": "Bijna perfect in alles",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 3,
+        "core": 3,
+        "kracht": 2
+      }
+    },
+    "81": {
+      "name": "De Absolute Unit",
+      "description": "Maximum in alles - respect!",
+      "breakdown": {
+        "mobiliteit": 3,
+        "loop": 3,
+        "core": 3,
+        "kracht": 3
+      }
+    }
+  }
+}
