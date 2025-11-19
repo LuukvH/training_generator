@@ -43,10 +43,12 @@ function renderExercisePages() {
     exercises.forEach(station => {
         station.oefeningen.forEach(ex => {
             html += `<div class='exercise-page'>`;
-            html += `<img src='${ex.afbeelding}' class='exercise-img' alt='${ex.naam}'>`;
-            html += `<div class='exercise-info'>`;
+            html += `<div class='exercise-header'>`;
             html += `<div class='exercise-title'>${ex.naam}</div>`;
             html += `<div class='exercise-category'>Categorie: ${station.categorie.charAt(0).toUpperCase() + station.categorie.slice(1)}</div>`;
+            html += `</div>`;
+            html += `<div class='exercise-body-row'>`;
+            html += `<img src='${ex.afbeelding}' class='exercise-img' alt='${ex.naam}'>`;
             html += `<table class='variant-table'>`;
             html += `<tr><th>Variant</th><th>Sets</th><th>Herhalingen</th><th>Duur</th><th>Beschrijving</th></tr>`;
             ex.variaties.forEach((variant, idx) => {
@@ -59,7 +61,8 @@ function renderExercisePages() {
                 html += `</tr>`;
             });
             html += `</table>`;
-            // Split profile table into 3 columns
+            html += `</div>`;
+            html += `<div class='profile-table-row'>`;
             html += renderProfileTable(station.categorie);
             html += `</div>`;
             html += `</div>`;
